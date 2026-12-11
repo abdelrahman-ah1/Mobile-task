@@ -55,6 +55,21 @@ flutter test             # 2 widget tests: prices render, error + retry renders
 Requires Flutter 3.5 or newer (Dart 3.5+). `INTERNET` permission is already set in
 `android/app/src/main/AndroidManifest.xml`; iOS needs nothing extra.
 
+### On Windows
+
+1. Install the Flutter SDK: download the Windows zip from
+   <https://docs.flutter.dev/get-started/install/windows>, unzip it to a short path
+   such as `C:\src\flutter` (not Program Files), and add `C:\src\flutter\bin` to PATH.
+2. Open a new terminal and run `flutter doctor`. Install Android Studio if it asks,
+   and accept the Android licences with `flutter doctor --android-licenses`.
+3. In the project folder run `flutter pub get`, then `flutter devices` to see what
+   Flutter can run on.
+4. `flutter run -d chrome` opens it in the browser straight away. With an Android
+   phone plugged in and USB debugging enabled, `flutter run` installs it on the phone.
+
+No environment variables, no API keys and no extra setup: the app reads prices from
+the key-less source as soon as it starts.
+
 ## Structure
 
 ```
